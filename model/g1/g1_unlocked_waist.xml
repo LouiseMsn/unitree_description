@@ -534,10 +534,17 @@
     <jointactuatorfrc name="right_wrist_yaw_torque" joint="right_wrist_yaw_joint" />
 
   <!-- Sensors state -->
-    <gyro name="imu-torso-angular-velocity" site="imu_in_torso" noise="5e-4" cutoff="34.9"/>
-    <accelerometer name="imu-torso-linear-acceleration" site="imu_in_torso" noise="1e-2" cutoff="157"/>
-    <gyro name="imu-pelvis-angular-velocity" site="imu_in_pelvis" noise="5e-4" cutoff="34.9"/>
-    <accelerometer name="imu-pelvis-linear-acceleration" site="imu_in_pelvis" noise="1e-2" cutoff="157"/>
+  <framepos name="imu-torso-pos" objtype="site" objname="imu_in_torso"/>
+  <framequat name="imu-torso-quat" objtype="site" objname="imu_in_torso"/>
+  <gyro name="imu-torso-angular-velocity" site="imu_in_torso" noise="5e-4" cutoff="34.9"/>
+  <framelinvel name="imu-torso-linear-vel" objtype="site" objname="imu_in_torso"/>
+  <accelerometer name="imu-torso-linear-acceleration" site="imu_in_torso" noise="1e-2" cutoff="157"/>
+
+  <framepos name="imu-pelvis-pos" objtype="site" objname="imu_in_pelvis"/>
+  <framequat name="imu-pelvis-linear-quat" objtype="site" objname="imu_in_pelvis" />
+  <gyro name="imu-pelvis-angular-velocity" site="imu_in_pelvis" noise="5e-4" cutoff="34.9"/>
+  <framelinvel name="imu-pelvis-linear-vel" objtype="site" objname="imu_in_pelvis"/>
+  <accelerometer name="imu-pelvis-linear-acceleration" site="imu_in_pelvis" noise="1e-2" cutoff="157"/>
   </sensor>
 
   <!-- setup scene -->
